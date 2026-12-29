@@ -100,7 +100,9 @@ The central limit theorem says that the sum of many independent random numbers t
 
 The real experiment measures the refractive index of a prism at different wavelengths, to estimate the parameters $A$ and $B$ of the Cauchy relation:
 
-$$n(\lambda) = \sqrt{A + \frac{B}{\lambda^2}}$$
+```math
+n(\lambda) = \sqrt{A + \frac{B}{\lambda^2}}
+```
 
 The program repeats the experiment many times with the Monte Carlo method:
 
