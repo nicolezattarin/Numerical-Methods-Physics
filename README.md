@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.png" alt="Cover: a prism splitting light next to the field lines of a dipole" width="100%" />
+  <img src="assets/cover.png" alt="Field lines running from a positive to a negative charge" width="100%" />
 </p>
 
 # Numerical methods to solve physical and mathematical problems
